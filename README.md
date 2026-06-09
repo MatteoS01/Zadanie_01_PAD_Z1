@@ -10,6 +10,5 @@ Zbudować aplikację z oknem, w którym rozmieszczone będą trzy główne eleme
 -lewy pionowy panel z elementami (jak wyżej) przewijany pionowo
 -pusty border lub scrollviewer
 Pomiędzy elementami ma być przerwa 5-10px
-
 "
 
